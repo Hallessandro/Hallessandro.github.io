@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Alguns novos jogos de Game Boy que conheci recentemente"
+title: "Alguns jogos de Game Boy que conheci recentemente"
 date: 2026-12-02 12:00:00 -0300
 categories: [games, resenhas]
 ---
