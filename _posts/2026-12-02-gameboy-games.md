@@ -11,6 +11,16 @@ Um jogo de puzzle em que você controla uma aprendiz de maga. O objetivo é basi
 
 A principal mecânica do jogo é a possibilidade de criar e destruir blocos. Você precisa usar essas habilidades tanto para se movimentar pelos mapas quanto para derrotar os inimigos. É uma mecânica simples, mas que exige pensar bem sobre como utilizar os blocos disponíveis.
 
+<iframe
+  width="560"
+  height="315"
+  src="[https://youtube.com](https://youtu.be/b5leY-qNYec)"
+  title="Solomons Club Gameplay"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+  allowfullscreen>
+</iframe>
+
 **Operation C e Ninja Gaiden Shadow**
 
 Os dois nomes mais famosos da lista que dispensam grandes apresentações. Basta dizer que são ótimas versões de Contra e Ninja Gaiden para o console. São adaptações muito competentes que conseguem trazer a experiência dos jogos originais para o Game Boy.
